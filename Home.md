@@ -1,4 +1,4 @@
 Welcome to the EV4D wiki!
 
 Lights & text demo:
-![]([docs/wiki/Light&Text.png])
+![](https://github.com/Ondra09/EV4D/blob/master/docs/wiki/Light%26Text.png)
